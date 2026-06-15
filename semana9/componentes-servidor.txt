@@ -1,0 +1,14 @@
+* Sistema operativo
+Es la capa de software base que administra los recursos de hardware de la máquina. Proporciona el entorno esencial y los servicios necesarios para que las aplicaciones de servidor y los entornos de ejecución puedan inicializarse y operar de manera segura.
+
+* Node.js
+Es un entorno de ejecución de JavaScript para el backend basado en el motor V8 de Google. Permite ejecutar código JavaScript en el servidor de forma asíncrona y orientada a eventos, facilitando la creación de herramientas de red y APIs altamente escalables.
+
+* Aplicación server.js
+Es el archivo de código fuente principal desarrollado con Node.js y Express que define la lógica del negocio. Se encarga de configurar las rutas de la API, procesar las solicitudes HTTP entrantes de los clientes y estructurar las respuestas correspondientes.
+
+* Puerto
+Es un punto final de comunicación lógico e identificado numéricamente (como el puerto 3000) dentro del sistema operativo. Sirve para canalizar y dirigir el tráfico de red de datos de una aplicación específica, evitando que múltiples servicios interfieran entre sí.
+
+* Logs
+Son registros históricos o flujos de texto que la aplicación o el sistema imprimen en la consola para documentar eventos. Registran de forma cronológica los arranques del servidor, solicitudes procesadas, errores y advertencias críticas útiles para la depuración.
